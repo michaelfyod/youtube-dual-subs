@@ -2,7 +2,9 @@
 
 A Chrome extension that shows YouTube subtitles in two languages at once, for example Spanish with English underneath. Handy for language learning.
 
-![Two subtitle lines over a video, with the Move button above them](screenshots/subtitles.png)
+![Spanish and English subtitle lines over a YouTube video](screenshots/subtitles.webp)
+
+*Screenshot from [A Little Bit of Spanish While You Go About Your Day](https://www.youtube.com/watch?v=s09AsXLuJeM) by Spanish After Hours.*
 
 ## Features
 
