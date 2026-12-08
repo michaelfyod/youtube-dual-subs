@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 14px system-ui, sans-serif; width: 260px; margin: 0; padding: 14px; background: #1f1f1f; color: #eee; }
+  h1 { font-size: 15px; margin: 0 0 12px; }
+  label { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 10px 0; }
+  select, input[type=range] { width: 130px; }
+  select { background: #2c2c2c; color: #eee; border: 1px solid #444; border-radius: 4px; padding: 3px; }
+  input.wide { width: 100%; margin: 0; }
+  .value { color: #ffe066; font-variant-numeric: tabular-nums; }
+  .hint { font-size: 12px; color: #999; margin-top: 12px; line-height: 1.4; }
+</style>
+</head>
+<body>
+  <h1>Dual Subtitles</h1>
+  <label>Enabled <input type="checkbox" id="enabled"></label>
+  <label>Primary language <select id="primary"></select></label>
+  <label>Second language <select id="secondary"></select></label>
+  <label>Show second language <input type="checkbox" id="showSecondary"></label>
+  <label>Blur second language (until hover) <input type="checkbox" id="blurSecondary"></label>
+  <label>Font size <input type="range" id="fontSize" min="14" max="40" step="1"></label>
+  <label>Subtitle delay <span id="delayValue" class="value"></span></label>
+  <input type="range" id="delay" min="0" max="5" step="0.5" class="wide">
+  <div class="hint">Delay: subtitles appear and disappear later than the speech, so you can read what you did not catch by ear.</div>
+  <div class="hint">If there are no subtitles in the chosen language, YouTube's built-in auto-translation is used.</div>
+  <script src="popup.js"></script>
+</body>
+</html>

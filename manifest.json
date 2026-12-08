@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Dual Subtitles",
+  "version": "1.0.0",
+  "description": "Shows YouTube subtitles in two languages at once (for example, Spanish + English).",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Dual Subtitles"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["inject.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["bridge.js"],
+      "css": ["overlay.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
