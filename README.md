@@ -31,3 +31,7 @@ The extension works only on `youtube.com`. It collects nothing and sends nothing
 ## Notes
 
 The extension relies on how the YouTube player loads subtitles, so it may stop working when YouTube changes its site.
+
+## License
+
+[MIT](LICENSE)
