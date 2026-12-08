@@ -2,6 +2,8 @@
 
 A Chrome extension that shows YouTube subtitles in two languages at once, for example Spanish with English underneath. Handy for language learning.
 
+![Two subtitle lines over a video, with the Move button above them](screenshots/subtitles.png)
+
 ## Features
 
 - Two subtitle lines over the video: a primary language and a second language.
@@ -11,6 +13,12 @@ A Chrome extension that shows YouTube subtitles in two languages at once, for ex
 - Optional blur of the second language until you hover over it.
 - Adjustable font size.
 - Optional delay, so subtitles appear a little after the speech.
+
+## Settings
+
+Click the extension icon to open the settings:
+
+![Settings popup](screenshots/settings.png)
 
 ## Install
 
